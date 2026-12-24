@@ -4,8 +4,8 @@ import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  // Relative base so assets resolve on GitHub Pages (project served under /<repo>/).
-  base: './',
+  // Project Pages are served under the repository name.
+  base: '/Alma-do-mar/',
   plugins: [react()],
   resolve: {
     alias: {
